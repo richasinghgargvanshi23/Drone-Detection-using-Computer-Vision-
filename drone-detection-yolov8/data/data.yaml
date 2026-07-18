@@ -1,0 +1,24 @@
+# YOLOv8 dataset configuration for Drone Detection
+# Update 'path' to the absolute/relative path of your dataset root after download.
+
+path: ../data          # dataset root dir (relative to this file, or use absolute path)
+train: images/train     # train images (relative to 'path')
+val: images/val         # val images (relative to 'path')
+test: images/test       # test images (relative to 'path'), optional
+
+# Number of classes
+nc: 1
+
+# Class names
+names:
+  0: drone
+
+# NOTE:
+# If your chosen dataset has multiple classes (e.g., drone vs bird vs airplane),
+# update 'nc' and 'names' accordingly, for example:
+#
+# nc: 3
+# names:
+#   0: drone
+#   1: bird
+#   2: airplane
